@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЭкоМем — генератор мемов</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🌿 ЭкоМем</div>
+    </header>
+
+    <main>
+        <h1>Генератор эко-мемов</h1>
+        <p class="subtitle">
+            Создавай настроение и спасай планету!
+        </p>
+
+        <div class="meme-container">
+            <div id="placeholder">
+                🌍
+                <p>Твой мем появится здесь</p>
+            </div>
+
+            <img id="meme" src="" alt="Твой эко-мем" hidden>
+        </div>
+
+        <div class="buttons">
+            <button id="createBtn" onclick="createMeme()">
+                🎲 Создать мем
+            </button>
+
+            <button id="downloadBtn" onclick="downloadMeme()" disabled>
+                ⬇ Скачать мем
+            </button>
+        </div>
+
+        <p id="message"></p>
+    </main>
+
+    <footer>
+        Сделано с любовью к природе 💚
+    </footer>
+
+    <script>
+        const images = {{ images | tojson }};
+        let currentImage = "";
+
+        function createMeme() {
+            if (images.length === 0) {
+                document.getElementById("message").textContent =
+                    "Добавь картинки в папку static/img!";
+                return;
+            }
+
+            let available = images.filter(img => img !== currentImage);
+
+            if (available.length === 0) {
+                available = images;
+            }
+
+            currentImage = available[
+                Math.floor(Math.random() * available.length)
+            ];
+
+            const meme = document.getElementById("meme");
+
+            meme.src = "/static/img/" + currentImage;
+            meme.hidden = false;
+
+            document.getElementById("placeholder").hidden = true;
+            document.getElementById("downloadBtn").disabled = false;
+            document.getElementById("message").textContent =
+                "Твой эко-мем готов! 🌱";
+        }
+
+        function downloadMeme() {
+            if (!currentImage) return;
+
+            const link = document.createElement("a");
+            link.href = "/static/img/" + currentImage;
+            link.download = currentImage;
+
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+        }
+    </script>
+
+</body>
+</html>

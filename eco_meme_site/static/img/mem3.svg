@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#b9e8f4"/><stop offset="1" stop-color="#e4f4ce"/></linearGradient><filter id="sh"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-opacity=".2"/></filter></defs>
+<rect width="900" height="700" rx="24" fill="url(#bg)"/>
+<g font-family="Arial,sans-serif" font-weight="900" text-anchor="middle" fill="#183744">
+ <text x="450" y="76" font-size="39">КОГДА ВЗЯЛ МНОГОРАЗОВУЮ БУТЫЛКУ</text>
+ <text x="450" y="121" font-size="31">И ТЕПЕРЬ ХОДИШЬ С НЕЙ ВЕЗДЕ:</text>
+</g>
+<!-- proud person with bottle -->
+<g filter="url(#sh)">
+ <path d="M280 355 Q450 300 620 355 L650 555 250 555Z" fill="#e0a34d" stroke="#5d462b" stroke-width="10"/>
+ <circle cx="450" cy="245" r="95" fill="#f1c39b" stroke="#5b4135" stroke-width="9"/>
+ <path d="M357 225 Q370 125 470 145 Q535 150 544 225 Q505 185 470 190 Q415 165 357 225Z" fill="#5a4032"/>
+ <ellipse cx="416" cy="245" rx="10" ry="14" fill="#29201d"/><ellipse cx="484" cy="245" rx="10" ry="14" fill="#29201d"/>
+ <path d="M413 285 Q450 315 487 285" fill="none" stroke="#8f463e" stroke-width="8" stroke-linecap="round"/>
+ <path d="M300 390 Q225 410 210 490" fill="none" stroke="#f1c39b" stroke-width="35" stroke-linecap="round"/>
+ <path d="M600 390 Q670 410 690 490" fill="none" stroke="#f1c39b" stroke-width="35" stroke-linecap="round"/>
+ <!-- big bottle -->
+ <rect x="625" y="355" width="125" height="220" rx="30" fill="#46b9d1" stroke="#185a70" stroke-width="9"/>
+ <rect x="655" y="325" width="65" height="42" rx="9" fill="#267f9a" stroke="#185a70" stroke-width="7"/>
+ <path d="M642 445 Q687 470 733 445" fill="none" stroke="#baf4ff" stroke-width="12"/>
+ <text x="687" y="520" font-family="Arial" font-size="25" font-weight="900" text-anchor="middle" fill="#fff">МОЯ</text>
+ <text x="687" y="548" font-family="Arial" font-size="20" font-weight="900" text-anchor="middle" fill="#fff">ВОДА</text>
+</g>
+<g font-family="Arial,sans-serif" font-weight="900" text-anchor="middle">
+ <rect x="65" y="590" width="770" height="65" rx="12" fill="#183744"/>
+ <text x="450" y="634" font-size="30" fill="#fff">ЭТО НЕ БУТЫЛКА. ЭТО ЧЛЕН СЕМЬИ. 🥹</text>
+</g>
+</svg>

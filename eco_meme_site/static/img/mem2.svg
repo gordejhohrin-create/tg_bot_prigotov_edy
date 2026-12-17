@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f8d9c8"/><stop offset="1" stop-color="#eaa78f"/></linearGradient>
+ <filter id="shadow"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-opacity=".22"/></filter>
+</defs>
+<rect width="900" height="700" rx="24" fill="url(#bg)"/>
+<rect x="22" y="22" width="856" height="656" rx="18" fill="none" stroke="#fff4e9" stroke-width="5"/>
+<g font-family="Arial, sans-serif" font-weight="900" text-anchor="middle" fill="#24201e">
+ <text x="450" y="78" font-size="38">Я: «БУДУ ЭКОЛОГИЧНЫМ»</text>
+ <text x="450" y="123" font-size="30">ТАКЖЕ Я В МАГАЗИНЕ:</text>
+</g>
+<!-- human carrying absurd pile of plastic bags -->
+<g filter="url(#shadow)">
+ <path d="M338 295 Q450 245 562 295 L592 520 Q450 565 308 520Z" fill="#416d58" stroke="#263f34" stroke-width="10"/>
+ <circle cx="450" cy="235" r="83" fill="#f2bd91" stroke="#553d32" stroke-width="9"/>
+ <path d="M370 220 Q380 125 468 145 Q530 150 533 220 Q500 180 465 190 Q420 165 370 220Z" fill="#49352d"/>
+ <ellipse cx="420" cy="242" rx="9" ry="13" fill="#28201d"/><ellipse cx="480" cy="242" rx="9" ry="13" fill="#28201d"/>
+ <path d="M422 284 Q450 263 478 284" fill="none" stroke="#8f443c" stroke-width="8" stroke-linecap="round"/>
+ <path d="M325 330 Q235 300 210 365 L255 440 350 415Z" fill="#f2bd91" stroke="#553d32" stroke-width="8"/>
+ <path d="M575 330 Q665 300 690 365 L645 440 550 415Z" fill="#f2bd91" stroke="#553d32" stroke-width="8"/>
+ <!-- bags -->
+ <g stroke="#4d7da0" stroke-width="7" fill="#a9d8ec">
+  <path d="M150 345 L265 345 250 510 165 510Z"/><path d="M170 345 Q175 290 205 290 Q235 290 240 345" fill="none"/>
+  <path d="M245 390 L355 390 345 535 255 535Z"/><path d="M265 390 Q270 350 300 350 Q330 350 335 390" fill="none"/>
+ </g>
+ <g stroke="#6b9b64" stroke-width="7" fill="#b9dda7">
+  <path d="M635 350 L750 350 735 515 650 515Z"/><path d="M655 350 Q660 295 690 295 Q720 295 725 350" fill="none"/>
+  <path d="M550 395 L660 395 650 540 560 540Z"/><path d="M570 395 Q575 355 605 355 Q635 355 640 395" fill="none"/>
+ </g>
+</g>
+<g font-family="Arial,sans-serif" font-weight="900" text-anchor="middle">
+ <rect x="65" y="575" width="770" height="82" rx="13" fill="#29231f"/>
+ <text x="450" y="628" font-size="31" fill="#fff">«ПАКЕТ НУЖЕН? ДАВАЙТЕ ПЯТЬ» 🤡</text>
+</g>
+</svg>

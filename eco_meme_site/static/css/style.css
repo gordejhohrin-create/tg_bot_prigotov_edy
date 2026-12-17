@@ -1,0 +1,125 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf5e9;
+    color: #23452c;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: #246b3b;
+    padding: 22px 40px;
+    color: white;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+main {
+    width: 90%;
+    max-width: 700px;
+    margin: 55px auto;
+    text-align: center;
+    flex: 1;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #64816a;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.meme-container {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 25px #23452c15;
+}
+
+#meme {
+    width: 100%;
+    max-height: 430px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+#placeholder {
+    color: #79a47e;
+    font-size: 65px;
+}
+
+#placeholder p {
+    font-size: 17px;
+    margin-top: 15px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+button {
+    border: none;
+    border-radius: 12px;
+    padding: 16px 27px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #287c42;
+    color: white;
+    transition: 0.2s;
+}
+
+button:hover:not(:disabled) {
+    background: #195b30;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+#downloadBtn {
+    background: #e3a83c;
+    color: #30250d;
+}
+
+#downloadBtn:hover:not(:disabled) {
+    background: #d39220;
+}
+
+#message {
+    margin-top: 20px;
+    color: #39804a;
+    font-weight: bold;
+}
+
+footer {
+    background: #246b3b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

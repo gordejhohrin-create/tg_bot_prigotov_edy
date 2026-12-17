@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#d9e8d0"/><stop offset="1" stop-color="#8fbd91"/></linearGradient><filter id="sh"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-opacity=".2"/></filter></defs>
+<rect width="900" height="700" rx="24" fill="url(#bg)"/>
+<g font-family="Arial,sans-serif" font-weight="900" text-anchor="middle" fill="#1d3826">
+ <text x="450" y="77" font-size="42">КОГДА СОРТИРУЕШЬ МУСОР</text>
+ <text x="450" y="124" font-size="31">И КТО-ТО ГОВОРИТ: «ДА ЗАЧЕМ?»</text>
+</g>
+<!-- smug recycling champion -->
+<g filter="url(#sh)">
+ <circle cx="450" cy="290" r="105" fill="#f0c39b" stroke="#563f32" stroke-width="9"/>
+ <path d="M350 270 Q355 155 460 170 Q535 175 550 270 Q510 220 475 230 Q410 200 350 270Z" fill="#42352d"/>
+ <ellipse cx="414" cy="292" rx="10" ry="14" fill="#29201d"/><ellipse cx="486" cy="292" rx="10" ry="14" fill="#29201d"/>
+ <path d="M410 335 Q450 365 490 335" fill="none" stroke="#85443c" stroke-width="8" stroke-linecap="round"/>
+ <path d="M300 420 Q450 360 600 420 L650 565 H250Z" fill="#397b50" stroke="#214b31" stroke-width="10"/>
+ <path d="M350 420 L250 360 M550 420 L650 360" stroke="#f0c39b" stroke-width="30" stroke-linecap="round"/>
+ <!-- pointing finger -->
+ <path d="M600 370 Q660 310 705 270" stroke="#f0c39b" stroke-width="28" fill="none" stroke-linecap="round"/>
+ <path d="M705 270 L730 250" stroke="#f0c39b" stroke-width="24" stroke-linecap="round"/>
+</g>
+<g font-family="Arial,sans-serif" font-weight="900" text-anchor="middle">
+ <rect x="85" y="570" width="730" height="88" rx="13" fill="#203c29"/>
+ <text x="450" y="608" font-size="29" fill="#fff">А ЗАЧЕМ ТЕБЕ ЗУБЫ ЧИСТИТЬ?</text>
+ <text x="450" y="642" font-size="27" fill="#d7f36a">ОДИН РАЗ НЕ ПОМОЖЕТ ЖЕ 😏</text>
+</g>
+</svg>
